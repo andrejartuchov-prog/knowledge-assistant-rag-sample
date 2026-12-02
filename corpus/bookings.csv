@@ -1,0 +1,167 @@
+booking_id,booking_date,hotel,destination,consultant,synthetic
+B0001,2024-01-12,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0002,2024-01-12,Lindqvar Lodge,Quillon Highlands,Petra Lunden,true
+B0003,2024-01-16,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0004,2024-01-19,Merrowgate Inn,Velmora Coast,Ilse Marrow,true
+B0005,2024-01-23,Saltwren Inn,Sarnet Islands,Petra Lunden,true
+B0006,2024-01-28,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0007,2024-01-31,Gullstone Hotel,Sarnet Islands,Petra Lunden,true
+B0008,2024-02-17,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0009,2024-02-17,Hotel Ambrel Cove,Velmora Coast,Oren Callow,true
+B0010,2024-03-03,Tavrin Lodge,Quillon Highlands,Tomas Veyle,true
+B0011,2024-04-12,Brannick House,Sarnet Islands,Nadia Strell,true
+B0012,2024-04-27,Hotel Ostrevine,Velmora Coast,Ilse Marrow,true
+B0013,2024-04-30,Saltwren Inn,Sarnet Islands,Nadia Strell,true
+B0014,2024-05-02,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0015,2024-05-02,Tavrin Lodge,Quillon Highlands,Tomas Veyle,true
+B0016,2024-05-09,Saltwren Inn,Sarnet Islands,Ilse Marrow,true
+B0017,2024-05-15,Pellacre House,Quillon Highlands,Ilse Marrow,true
+B0018,2024-05-16,Lindqvar Lodge,Quillon Highlands,Petra Lunden,true
+B0019,2024-05-21,Gullstone Hotel,Sarnet Islands,Petra Lunden,true
+B0020,2024-05-26,Hotel Ostrevine,Velmora Coast,Ilse Marrow,true
+B0021,2024-06-02,Lindqvar Lodge,Quillon Highlands,Nadia Strell,true
+B0022,2024-06-10,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0023,2024-06-20,Merrowgate Inn,Velmora Coast,Ilse Marrow,true
+B0024,2024-06-23,Tavrin Lodge,Quillon Highlands,Petra Lunden,true
+B0025,2024-07-02,Pellacre House,Quillon Highlands,Oren Callow,true
+B0026,2024-07-02,Tavrin Lodge,Quillon Highlands,Tomas Veyle,true
+B0027,2024-07-07,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0028,2024-07-12,Brannick House,Sarnet Islands,Petra Lunden,true
+B0029,2024-07-26,Merrowgate Inn,Velmora Coast,Petra Lunden,true
+B0030,2024-08-03,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0031,2024-08-08,Hotel Ambrel Cove,Velmora Coast,Oren Callow,true
+B0032,2024-08-08,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0033,2024-08-23,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0034,2024-08-23,Hotel Ambrel Cove,Velmora Coast,Petra Lunden,true
+B0035,2024-08-25,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0036,2024-09-01,Tavrin Lodge,Quillon Highlands,Tomas Veyle,true
+B0037,2024-09-02,Gullstone Hotel,Sarnet Islands,Petra Lunden,true
+B0038,2024-09-09,Hotel Ostrevine,Velmora Coast,Petra Lunden,true
+B0039,2024-09-12,Gullstone Hotel,Sarnet Islands,Petra Lunden,true
+B0040,2024-09-19,Tavrin Lodge,Quillon Highlands,Tomas Veyle,true
+B0041,2024-10-10,Hotel Ambrel Cove,Velmora Coast,Oren Callow,true
+B0042,2024-10-11,Tavrin Lodge,Quillon Highlands,Tomas Veyle,true
+B0043,2024-10-12,Hotel Ostrevine,Velmora Coast,Nadia Strell,true
+B0044,2024-10-16,Saltwren Inn,Sarnet Islands,Petra Lunden,true
+B0045,2024-10-30,Gullstone Hotel,Sarnet Islands,Oren Callow,true
+B0046,2024-11-06,Pellacre House,Quillon Highlands,Tomas Veyle,true
+B0047,2024-11-06,Tavrin Lodge,Quillon Highlands,Tomas Veyle,true
+B0048,2024-11-07,Merrowgate Inn,Velmora Coast,Nadia Strell,true
+B0049,2024-11-08,Lindqvar Lodge,Quillon Highlands,Oren Callow,true
+B0050,2024-11-15,Gullstone Hotel,Sarnet Islands,Nadia Strell,true
+B0051,2024-11-16,Saltwren Inn,Sarnet Islands,Petra Lunden,true
+B0052,2024-11-24,Hotel Ostrevine,Velmora Coast,Tomas Veyle,true
+B0053,2024-11-26,Hotel Ambrel Cove,Velmora Coast,Oren Callow,true
+B0054,2024-11-27,Hotel Ostrevine,Velmora Coast,Nadia Strell,true
+B0055,2024-12-03,Hotel Ostrevine,Velmora Coast,Ilse Marrow,true
+B0056,2024-12-07,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0057,2024-12-14,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0058,2024-12-14,Lindqvar Lodge,Quillon Highlands,Petra Lunden,true
+B0059,2024-12-16,Brannick House,Sarnet Islands,Tomas Veyle,true
+B0060,2024-12-16,Merrowgate Inn,Velmora Coast,Nadia Strell,true
+B0061,2024-12-19,Merrowgate Inn,Velmora Coast,Oren Callow,true
+B0062,2024-12-21,Gullstone Hotel,Sarnet Islands,Tomas Veyle,true
+B0063,2025-01-04,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0064,2025-01-10,Pellacre House,Quillon Highlands,Tomas Veyle,true
+B0065,2025-01-14,Pellacre House,Quillon Highlands,Nadia Strell,true
+B0066,2025-01-16,Gullstone Hotel,Sarnet Islands,Petra Lunden,true
+B0067,2025-01-16,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0068,2025-01-29,Brannick House,Sarnet Islands,Ilse Marrow,true
+B0069,2025-02-22,Lindqvar Lodge,Quillon Highlands,Petra Lunden,true
+B0070,2025-02-23,Gullstone Hotel,Sarnet Islands,Ilse Marrow,true
+B0071,2025-03-01,Hotel Ostrevine,Velmora Coast,Tomas Veyle,true
+B0072,2025-03-03,Merrowgate Inn,Velmora Coast,Tomas Veyle,true
+B0073,2025-03-04,Hotel Ostrevine,Velmora Coast,Tomas Veyle,true
+B0074,2025-03-05,Gullstone Hotel,Sarnet Islands,Petra Lunden,true
+B0075,2025-03-06,Lindqvar Lodge,Quillon Highlands,Nadia Strell,true
+B0076,2025-03-09,Gullstone Hotel,Sarnet Islands,Nadia Strell,true
+B0077,2025-03-15,Gullstone Hotel,Sarnet Islands,Oren Callow,true
+B0078,2025-03-19,Tavrin Lodge,Quillon Highlands,Ilse Marrow,true
+B0079,2025-03-22,Merrowgate Inn,Velmora Coast,Ilse Marrow,true
+B0080,2025-04-10,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0081,2025-04-11,Lindqvar Lodge,Quillon Highlands,Oren Callow,true
+B0082,2025-04-13,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0083,2025-04-13,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0084,2025-04-25,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0085,2025-05-03,Hotel Ostrevine,Velmora Coast,Ilse Marrow,true
+B0086,2025-05-12,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0087,2025-05-13,Gullstone Hotel,Sarnet Islands,Ilse Marrow,true
+B0088,2025-05-18,Gullstone Hotel,Sarnet Islands,Ilse Marrow,true
+B0089,2025-05-24,Gullstone Hotel,Sarnet Islands,Petra Lunden,true
+B0090,2025-05-24,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0091,2025-05-31,Merrowgate Inn,Velmora Coast,Ilse Marrow,true
+B0092,2025-06-04,Tavrin Lodge,Quillon Highlands,Oren Callow,true
+B0093,2025-06-07,Tavrin Lodge,Quillon Highlands,Tomas Veyle,true
+B0094,2025-06-18,Hotel Ostrevine,Velmora Coast,Tomas Veyle,true
+B0095,2025-07-09,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0096,2025-07-27,Saltwren Inn,Sarnet Islands,Petra Lunden,true
+B0097,2025-08-20,Tavrin Lodge,Quillon Highlands,Tomas Veyle,true
+B0098,2025-09-07,Hotel Ambrel Cove,Velmora Coast,Nadia Strell,true
+B0099,2025-09-11,Hotel Ostrevine,Velmora Coast,Ilse Marrow,true
+B0100,2025-09-12,Hotel Ambrel Cove,Velmora Coast,Nadia Strell,true
+B0101,2025-09-14,Tavrin Lodge,Quillon Highlands,Petra Lunden,true
+B0102,2025-09-23,Pellacre House,Quillon Highlands,Tomas Veyle,true
+B0103,2025-10-24,Pellacre House,Quillon Highlands,Tomas Veyle,true
+B0104,2025-11-04,Hotel Ambrel Cove,Velmora Coast,Oren Callow,true
+B0105,2025-11-15,Hotel Ostrevine,Velmora Coast,Ilse Marrow,true
+B0106,2025-12-08,Lindqvar Lodge,Quillon Highlands,Ilse Marrow,true
+B0107,2025-12-14,Lindqvar Lodge,Quillon Highlands,Oren Callow,true
+B0108,2025-12-18,Hotel Ambrel Cove,Velmora Coast,Tomas Veyle,true
+B0109,2025-12-23,Hotel Ostrevine,Velmora Coast,Ilse Marrow,true
+B0110,2025-12-25,Lindqvar Lodge,Quillon Highlands,Petra Lunden,true
+B0111,2025-12-27,Lindqvar Lodge,Quillon Highlands,Petra Lunden,true
+B0112,2026-01-07,Gullstone Hotel,Sarnet Islands,Petra Lunden,true
+B0113,2026-01-11,Hotel Ambrel Cove,Velmora Coast,Tomas Veyle,true
+B0114,2026-01-12,Hotel Ostrevine,Velmora Coast,Ilse Marrow,true
+B0115,2026-01-18,Brannick House,Sarnet Islands,Petra Lunden,true
+B0116,2026-01-18,Pellacre House,Quillon Highlands,Tomas Veyle,true
+B0117,2026-01-19,Merrowgate Inn,Velmora Coast,Tomas Veyle,true
+B0118,2026-01-29,Brannick House,Sarnet Islands,Petra Lunden,true
+B0119,2026-02-02,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0120,2026-02-08,Tavrin Lodge,Quillon Highlands,Nadia Strell,true
+B0121,2026-02-15,Pellacre House,Quillon Highlands,Nadia Strell,true
+B0122,2026-02-16,Gullstone Hotel,Sarnet Islands,Nadia Strell,true
+B0123,2026-03-03,Gullstone Hotel,Sarnet Islands,Petra Lunden,true
+B0124,2026-03-08,Merrowgate Inn,Velmora Coast,Tomas Veyle,true
+B0125,2026-03-16,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0126,2026-03-18,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0127,2026-03-21,Tavrin Lodge,Quillon Highlands,Tomas Veyle,true
+B0128,2026-03-23,Hotel Ambrel Cove,Velmora Coast,Petra Lunden,true
+B0129,2026-03-31,Hotel Ambrel Cove,Velmora Coast,Nadia Strell,true
+B0130,2026-04-03,Hotel Ambrel Cove,Velmora Coast,Tomas Veyle,true
+B0131,2026-04-06,Gullstone Hotel,Sarnet Islands,Petra Lunden,true
+B0132,2026-04-09,Hotel Ambrel Cove,Velmora Coast,Nadia Strell,true
+B0133,2026-04-11,Hotel Ostrevine,Velmora Coast,Ilse Marrow,true
+B0134,2026-04-14,Hotel Ostrevine,Velmora Coast,Nadia Strell,true
+B0135,2026-04-15,Hotel Ostrevine,Velmora Coast,Ilse Marrow,true
+B0136,2026-04-17,Gullstone Hotel,Sarnet Islands,Nadia Strell,true
+B0137,2026-04-17,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0138,2026-04-19,Gullstone Hotel,Sarnet Islands,Petra Lunden,true
+B0139,2026-04-27,Brannick House,Sarnet Islands,Petra Lunden,true
+B0140,2026-05-01,Merrowgate Inn,Velmora Coast,Ilse Marrow,true
+B0141,2026-05-06,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0142,2026-05-19,Lindqvar Lodge,Quillon Highlands,Oren Callow,true
+B0143,2026-06-01,Gullstone Hotel,Sarnet Islands,Nadia Strell,true
+B0144,2026-06-19,Hotel Ambrel Cove,Velmora Coast,Petra Lunden,true
+B0145,2026-06-23,Lindqvar Lodge,Quillon Highlands,Nadia Strell,true
+B0146,2026-06-25,Pellacre House,Quillon Highlands,Nadia Strell,true
+B0147,2026-07-06,Brannick House,Sarnet Islands,Tomas Veyle,true
+B0148,2026-07-07,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0149,2026-07-22,Brannick House,Sarnet Islands,Petra Lunden,true
+B0150,2026-07-28,Pellacre House,Quillon Highlands,Petra Lunden,true
+B0151,2026-08-06,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0152,2026-08-06,Merrowgate Inn,Velmora Coast,Tomas Veyle,true
+B0153,2026-08-07,Hotel Ostrevine,Velmora Coast,Tomas Veyle,true
+B0154,2026-08-11,Tavrin Lodge,Quillon Highlands,Tomas Veyle,true
+B0155,2026-08-15,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0156,2026-09-12,Brannick House,Sarnet Islands,Ilse Marrow,true
+B0157,2026-09-15,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0158,2026-09-26,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0159,2026-09-30,Tavrin Lodge,Quillon Highlands,Ilse Marrow,true
+B0160,2026-10-05,Lindqvar Lodge,Quillon Highlands,Tomas Veyle,true
+B0161,2026-10-13,Merrowgate Inn,Velmora Coast,Oren Callow,true
+B0162,2026-10-15,Hotel Ambrel Cove,Velmora Coast,Ilse Marrow,true
+B0163,2026-10-16,Hotel Ambrel Cove,Velmora Coast,Nadia Strell,true
+B0164,2026-10-24,Pellacre House,Quillon Highlands,Tomas Veyle,true
+B0165,2026-11-09,Hotel Ostrevine,Velmora Coast,Nadia Strell,true
+B0166,2026-11-23,Tavrin Lodge,Quillon Highlands,Tomas Veyle,true
